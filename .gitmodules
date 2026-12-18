@@ -94,7 +94,7 @@
         url = https://github.com/coupewx/CDEPS
         fxDONOTUSEurl = https://github.com/ESCOMP/CDEPS
         fxrequired = ToplevelRequired
-        branch = cesm_3_0_alpha11a_uvphyto
+        fxtag = 1048341d96238dd3c38b54cdfb78cf4a19dfda35
 
 [submodule "cmeps"]
         path = components/cmeps
