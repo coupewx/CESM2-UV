@@ -1,0 +1,28 @@
+This documents the steps required to run a forced ocean sea ice simulation with CESM3-UVphyto.
+
+
+
+Step 1: Download code
+git clone -b cesm_3_0_alpha11a_uvphyto https://github.com/coupewx/CESM2-UV.git cesm3_uvphyto
+cd cesm3_uvphyto
+./bin/git-fleximod update
+
+The line ./bin/git-fleximod update will pull from the components CDEPS, CMEPS, MOM6, and MARBL.
+
+https://github.com/coupewx/CDEPS/tree/cesm_3_0_alpha11a_uvphyto
+https://github.com/coupewx/CMEPS/tree/cesm_3_0_alpha11a_uvphyto
+https://github.com/coupewx/MOM6-UVphyto/tree/cesm_3_0_alpha11a_uvphyto
+https://github.com/coupewx/MARBL/tree/cesm_3_0_alpha11a_uvphyto
+
+
+CESM3-UVphyto has been tested with the compset GW1850MARBL_JRA.
+
+cd cime/scripts
+  
+./create_newcase --run-unsupported --compset GW1850MARBL_JRA --res TL319_t233 --case CASEDIR/GW1850MARBL_JRA_UVphyto --output-root /glade/derecho/scratch/jcoupe/
+
+./case.setup
+
+qcmd -- account ./case.build
+
+./case.submit
