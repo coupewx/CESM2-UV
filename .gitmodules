@@ -80,7 +80,7 @@
 	    url = https://github.com/coupewx/MOM_interface
 	    fxDONOTUSEurl = https://github.com/ESCOMP/MOM_interface
         fxrequired = ToplevelRequired
-        fxtag = e55771bf53f9d78799e292d158ef086370205f73
+        fxtag = 9f0a10e9a4d0db15eac141a530714652a228df28
 
 [submodule "cism"]
         path = components/cism
